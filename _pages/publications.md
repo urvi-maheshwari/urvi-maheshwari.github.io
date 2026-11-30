@@ -20,9 +20,13 @@ author_profile: true
 
 - Yu, Y., **Maheshwari, U.**, & Barner, D. (under review). Cross-modal calibration of number estimates.
 
-## In Press 
+## Forthcoming
 
 - **Maheshwari, U.**, & Barner, D. (in press). Cross-linguistic factors in early numerical development. In D. Purpura. (ed). The Intersection of Language and Mathematics: Theories, Empirical Evidence, and Future Directions. London: Palgrave MacMillan. [[psyarxiv]](https://osf.io/preprints/psyarxiv/bjehx_v1)
+
+- Yu, Y., Boni, I., Cheung, P.,… **Maheshwari, U.**, … & Barner, D. (stage 1 registered report: accepted in-principle). ManyNumbers 3: A multi-lab study of demographic correlates of early number knowledge. *Developmental Science*. [[stage 1 report]](https://osf.io/re39y)
+
+- Abreu-Mendoza, R. A., Barner, D., Boni, I.,… **Maheshwari, U.**, … & Gunderson, E. (stage 1 registered report: accepted in-principle). ManyNumbers 1: A multi-lab international study of early number knowledge. *Developmental Science*. [[stage 1 report]](https://osf.io/hxe3j)
 
 ## 2026
 
@@ -34,15 +38,11 @@ author_profile: true
 
 - **Maheshwari, U.**, & Barner, D. (2026). Exact numerical reasoning in blind children and adults. *Cognition, 267*, 106351. [[published]](https://www.sciencedirect.com/science/article/pii/S0010027725002926?dgcid=author) [[psyarxiv]](https://osf.io/preprints/psyarxiv/hq9c3_v1) [[PDF]](/assets/Maheshwari_Barner_2026_Cognition.pdf)
 
-- Yu, Y., Boni, I., Cheung, P.,… **Maheshwari, U.**, … & Barner, D. (stage 1 registered report: accepted in-principle). ManyNumbers 3: A multi-lab study of demographic correlates of early number knowledge. *Developmental Science*. [[stage 1 report]](https://osf.io/re39y)
-  
 ## 2025
   
 - **Maheshwari, U.**, & Barner, D. (2025). Twice upon a time: Children use syntax to learn the meanings of yesterday and tomorrow. *Developmental Science, 28*(2), e13600. [[published]](https://onlinelibrary.wiley.com/doi/10.1111/desc.13600) [[psyarxiv]](https://osf.io/preprints/osf/hc5vm) [[PDF]](/assets/Maheshwari_Barner_2025_Developmental_Science.pdf)
 
 - Van Hedger, S. C., & **Maheshwari, U.** (2025). Language and music in the brain: Balancing domain-specific and domain-general mechanisms. In E. Andrews & S. Kiran. (eds). The Cambridge Handbook of Language and Brain. Cambridge: Cambridge University Press. pp. 459 - 498. [[book]](https://www.cambridge.org/in/universitypress/subjects/languages-linguistics/psycholinguistics-and-neurolinguistics/cambridge-handbook-language-and-brain?format=HB&isbn=9781009202282) [[chapter]](https://www.cambridge.org/core/books/cambridge-handbook-of-language-and-brain/music-and-language-in-the-brain/AA6968A85B66FB78E7E883C66C805F82) [[PDF]](/assets/VanHedger_Maheshwari_2025_Cambridge.pdf)
-
-- Abreu-Mendoza, R. A., Barner, D., Boni, I.,… **Maheshwari, U.**, … & Gunderson, E. (stage 1 registered report: accepted in-principle). ManyNumbers 1: A multi-lab international study of early number knowledge. *Developmental Science*. [[stage 1 report]](https://osf.io/hxe3j)
 
 ## 2022
 
