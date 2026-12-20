@@ -16,7 +16,7 @@ author_profile: true
 
 - **Maheshwari, U.**, Walker, C.M., & Barner, D. (under review). Do young children represent multiple mutually exclusive possibilities? [[psyarxiv]](https://osf.io/preprints/psyarxiv/bq3sk_v2/)
 
-- **Maheshwari, U.** <sup>a</sup>, Boskovic, K.<sup>a</sup>, & Barner, D. (under review). Does analogy drive the extension of words across number and space? [[psyarxiv]](https://osf.io/preprints/psyarxiv/bq3sk_v2)
+- **Maheshwari, U.** <sup>a</sup>, Boskovic, K.<sup>a</sup>, & Barner, D. (under review). Does analogy drive the extension of words across number and space? [[psyarxiv]](https://www.psyarxiv.org/preprint/ucxra/v3)
 
 - Yu, Y., **Maheshwari, U.**, & Barner, D. (under review). Cross-modal calibration of number estimates.
 
